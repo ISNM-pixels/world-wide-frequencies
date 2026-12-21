@@ -103,5 +103,10 @@
         }
       ]
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "respaldo/estado-local": false
+    }
+  }
 }
